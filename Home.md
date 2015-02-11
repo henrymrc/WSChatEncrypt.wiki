@@ -1,1 +1,1 @@
-Welcome to the WSChatEncrypt wiki!
+WSChatEncrypt
